@@ -24,8 +24,7 @@ College palette, taken from the official MIT CSN logo:
 | Orange (accent) | `#DD7945` |
 | Light | `#E8F0F2`, `#FFFFFF` |
 
-The screen designs are in [`design/`](design/). They are viewable on the design canvas:
-https://claude.ai/artifact/A5YHQbKunwuqdxKKdxATHx
+The screen designs are in [`design/`](design/).
 
 ## Install
 
